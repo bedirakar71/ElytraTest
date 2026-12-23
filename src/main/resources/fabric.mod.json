@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "elytratest",
+  "version": "${version}",
+  "name": "Elytra Test",
+  "description": "Single-player Elytra and firework movement test mod.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.elytratest.ElytraTestClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
